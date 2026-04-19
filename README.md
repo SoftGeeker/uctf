@@ -1,1 +1,1 @@
-# uctf
+# uctf-Universal Class Timetable Format
